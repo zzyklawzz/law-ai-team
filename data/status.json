@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Dec 1, 2026, 9:30 PM (Malaysia time, UTC+8)",
+  "lastUpdated": "Dec 2, 2026, 9:30 PM (Malaysia time, UTC+8)",
   "logs": [
     {
       "id": "cs",
@@ -121,6 +121,12 @@
           "detail": "Outlined a human-approved feedback loop so support replies improve over time; hand-off to the support team planned after QA fixes.",
           "status": "Done",
           "date": "2026-11-27"
+        },
+        {
+          "title": "Support dashboard visual redesign",
+          "detail": "Redesigned the look of the support dashboard while keeping the original colour palette; features and content unchanged.",
+          "status": "Done",
+          "date": "2026-12-02"
         }
       ]
     },
