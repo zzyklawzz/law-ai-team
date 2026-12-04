@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Dec 3, 2026, 9:35 PM (Malaysia time, UTC+8)",
+  "lastUpdated": "Dec 4, 2026, 9:35 PM (Malaysia time, UTC+8)",
   "logs": [
     {
       "id": "cs",
@@ -127,6 +127,24 @@
           "detail": "Redesigned the look of the support dashboard while keeping the original colour palette; features and content unchanged.",
           "status": "Done",
           "date": "2026-12-02"
+        },
+        {
+          "title": "Support approach comparison",
+          "detail": "Compared the in-house support stack with commercial support products on accuracy and cost; recommended keeping the current stack and adding retrieval-quality steps.",
+          "status": "Done",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Support knowledge base and workflow audit",
+          "detail": "Audited the support knowledge base files and automation workflows; produced a prioritised improvement list (error alerting, consistency fixes, test scoring). Awaiting direction before any changes.",
+          "status": "Done",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Support system quality review",
+          "detail": "Gave an overall assessment of the support system's design strengths and maintenance risks.",
+          "status": "Done",
+          "date": "2026-12-04"
         }
       ]
     },
