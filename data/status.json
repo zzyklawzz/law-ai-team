@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Dec 5, 2026, 9:30 PM (Malaysia time, UTC+8)",
+  "lastUpdated": "Dec 6, 2026, 9:30 PM (Malaysia time, UTC+8)",
   "logs": [
     {
       "id": "cs",
@@ -151,6 +151,12 @@
           "detail": "Assessed whether adding a curated customer-expression library to the support system would help; recommended it, with a few structural fixes (map entries to the system's intent codes, drop redundant keyword fields) before integration.",
           "status": "Done",
           "date": "2026-12-05"
+        },
+        {
+          "title": "Support workflow pre-test review",
+          "detail": "Reviewed the latest support workflow revision before testing: checked the fixes, flagged remaining risks and listed pre-test setup steps. Explained two reliability fixes (auto-pause recovery and failure messaging) in plain terms.",
+          "status": "Done",
+          "date": "2026-12-06"
         }
       ]
     },
