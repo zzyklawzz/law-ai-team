@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Dec 7, 2026, 9:30 PM (Malaysia time, UTC+8)",
+  "lastUpdated": "Dec 8, 2026, 9:30 PM (Malaysia time, UTC+8)",
   "logs": [
     {
       "id": "cs",
@@ -169,6 +169,36 @@
           "detail": "Outlined a phased plan for connecting the dashboard to real data, starting with the inquiries and system health pages.",
           "status": "Done",
           "date": "2026-12-07"
+        },
+        {
+          "title": "Support dashboard UAT front end and backend skeleton",
+          "detail": "Updated the UAT front end to match the real data structures and built a local backend skeleton with mock data. Nothing was deployed and no live systems were changed.",
+          "status": "Done",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Support dashboard V1 UAT deployment",
+          "detail": "Built and deployed the support dashboard to a UAT environment on read-only real data, with HTTPS and login protection. Applied the confirmed KPI definitions and verified the auto-refresh, date filters and data-source recovery. Awaiting manual UAT sign-off.",
+          "status": "Done",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Support automation error summary",
+          "detail": "Compiled a read-only summary of recent automation workflow errors for follow-up by the support team. No workflows or data were changed.",
+          "status": "Done",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Inquiry export and replay-test plan",
+          "detail": "Suggested ways to export past customer inquiries in bulk and turn them into a replay test set for the support AI. Waiting for the exported conversations.",
+          "status": "In progress",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Support reply root-cause review",
+          "detail": "Investigated why a support reply missed later customer messages in the same turn. Found the message buffer can drop unreplied customer messages, and recommended fixes for message batching and answer coverage, compared with how other support platforms batch messages.",
+          "status": "Done",
+          "date": "2026-12-08"
         }
       ]
     },
