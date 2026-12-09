@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Dec 8, 2026, 9:30 PM (Malaysia time, UTC+8)",
+  "lastUpdated": "Dec 9, 2026, 9:24 PM (Malaysia time, UTC+8)",
   "logs": [
     {
       "id": "cs",
@@ -199,6 +199,12 @@
           "detail": "Investigated why a support reply missed later customer messages in the same turn. Found the message buffer can drop unreplied customer messages, and recommended fixes for message batching and answer coverage, compared with how other support platforms batch messages.",
           "status": "Done",
           "date": "2026-12-08"
+        },
+        {
+          "title": "Presale activation date check",
+          "detail": "Checked the records for a new outlet's temporary presale activation date and drafted a note for Law to send to the tech team, with a reminder set for the next day. No files were changed.",
+          "status": "Done",
+          "date": "2026-12-09"
         }
       ]
     },
