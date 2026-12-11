@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Dec 10, 2026, 9:30 PM (Malaysia time, UTC+8)",
+  "lastUpdated": "Dec 11, 2026, 9:30 PM (Malaysia time, UTC+8)",
   "logs": [
     {
       "id": "cs",
@@ -217,6 +217,12 @@
           "detail": "Reviewed a rebuilt support workflow package; found it not ready for launch and listed what to fix first.",
           "status": "Done",
           "date": "2026-12-10"
+        },
+        {
+          "title": "Support workflow testing and bug fixing",
+          "detail": "Retested complaint/feedback handling with an acknowledgement reply to the customer; fixing a bug where the confirmation step rejected a customer's 'yes' in the application flow.",
+          "status": "In progress",
+          "date": "2026-12-11"
         }
       ]
     },
