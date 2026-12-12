@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Dec 11, 2026, 9:30 PM (Malaysia time, UTC+8)",
+  "lastUpdated": "Dec 12, 2026, 9:30 PM (Malaysia time, UTC+8)",
   "logs": [
     {
       "id": "cs",
@@ -221,8 +221,26 @@
         {
           "title": "Support workflow testing and bug fixing",
           "detail": "Retested complaint/feedback handling with an acknowledgement reply to the customer; fixing a bug where the confirmation step rejected a customer's 'yes' in the application flow.",
-          "status": "In progress",
+          "status": "Done",
           "date": "2026-12-11"
+        },
+        {
+          "title": "Support system candidate package testing",
+          "detail": "Tested a candidate release of the support system, reviewed bug reports, and wrote up a test report with deployment notes.",
+          "status": "Done",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Support system bug fixes and test environment",
+          "detail": "Reviewing fixes, running regression tests in a test environment, and preparing the next deployment package.",
+          "status": "In progress",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Support request dashboard planning",
+          "detail": "Planned a dashboard that syncs customer requests from a spreadsheet so staff can handle them in one place.",
+          "status": "In progress",
+          "date": "2026-12-12"
         }
       ]
     },
