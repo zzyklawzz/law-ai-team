@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "Dec 12, 2026, 9:30 PM (Malaysia time, UTC+8)",
+  "lastUpdated": "Dec 13, 2026, 9:35 PM (Malaysia time, UTC+8)",
   "logs": [
     {
       "id": "cs",
@@ -241,6 +241,18 @@
           "detail": "Planned a dashboard that syncs customer requests from a spreadsheet so staff can handle them in one place.",
           "status": "In progress",
           "date": "2026-12-12"
+        },
+        {
+          "title": "Support system: survey comment and knowledge-base sync candidates",
+          "detail": "Reviewed and tested candidate packages for optional survey comments and automatic knowledge-base sync; ready for test-environment rollout.",
+          "status": "Done",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Support system: automatic recovery fix",
+          "detail": "Developing and testing a fix so interrupted support requests recover automatically; investigating a reply-language bug found in testing.",
+          "status": "In progress",
+          "date": "2026-12-13"
         }
       ]
     },
